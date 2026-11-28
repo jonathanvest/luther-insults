@@ -7,7 +7,9 @@
     "year": "1530",
     "translation": "New literal translation from the German, made for this app",
     "reference": "Weimar edition (WA) 30.2, p. 635",
-    "link": "https://archive.org/details/dmartinlutherswe1302luth"
+    "link": "https://archive.org/details/dmartinlutherswe1302luth",
+    "audio": "/audio/papist-ass.m4a",
+    "audioGerman": "/audio/papist-ass-de.m4a"
   },
   {
     "id": "ass-ears",
@@ -17,7 +19,9 @@
     "year": "1530",
     "translation": "New literal translation from the German, made for this app",
     "reference": "WA 30.2, p. 636",
-    "link": "https://archive.org/details/dmartinlutherswe1302luth"
+    "link": "https://archive.org/details/dmartinlutherswe1302luth",
+    "audio": "/audio/ass-ears.m4a",
+    "audioGerman": "/audio/ass-ears-de.m4a"
   },
   {
     "id": "cow-new-gate",
@@ -27,7 +31,9 @@
     "year": "1530",
     "translation": "New literal translation from the German, made for this app",
     "reference": "WA 30.2, p. 636",
-    "link": "https://archive.org/details/dmartinlutherswe1302luth"
+    "link": "https://archive.org/details/dmartinlutherswe1302luth",
+    "audio": "/audio/cow-new-gate.m4a",
+    "audioGerman": "/audio/cow-new-gate-de.m4a"
   },
   {
     "id": "doctor-snot-spoon",
@@ -37,7 +43,9 @@
     "year": "1530",
     "translation": "New literal translation from the German, made for this app. (The Weimar editors identify \"Doctor Smith\" as Johann Faber and \"Doctor Snot-Spoon\" as Johannes Cochlaeus.)",
     "reference": "WA 30.2, p. 636",
-    "link": "https://archive.org/details/dmartinlutherswe1302luth"
+    "link": "https://archive.org/details/dmartinlutherswe1302luth",
+    "audio": "/audio/doctor-snot-spoon.m4a",
+    "audioGerman": "/audio/doctor-snot-spoon-de.m4a"
   },
   {
     "id": "princes-fools-knaves",
@@ -47,7 +55,9 @@
     "year": "1523",
     "translation": "Wace & Buchheim, First Principles of the Reformation (1883)",
     "reference": "English: Wace & Buchheim, introduction; German: WA 11, pp. 267–268",
-    "link": "https://ccel.org/ccel/luther/first_prin"
+    "link": "https://ccel.org/ccel/luther/first_prin",
+    "audio": "/audio/princes-fools-knaves.m4a",
+    "audioGerman": "/audio/princes-fools-knaves-de.m4a"
   },
   {
     "id": "warm-water-blockhead",
@@ -56,7 +66,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § CCCLIV",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/warm-water-blockhead.m4a"
   },
   {
     "id": "decretals-ass",
@@ -65,7 +76,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § CCCCLXXV",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/decretals-ass.m4a"
   },
   {
     "id": "stinking-of-money",
@@ -74,7 +86,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § CCCCLXXVIII",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/stinking-of-money.m4a"
   },
   {
     "id": "doting-fool",
@@ -83,7 +96,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § LXI",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/doting-fool.m4a"
   },
   {
     "id": "undoubted-knaves",
@@ -92,7 +106,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § DXXIV",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/undoubted-knaves.m4a"
   },
   {
     "id": "belly-gods",
@@ -101,7 +116,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § DCCLXV",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/belly-gods.m4a"
   },
   {
     "id": "chimera",
@@ -110,7 +126,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § DCCLXXXV",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/chimera.m4a"
   },
   {
     "id": "swine-snouts",
@@ -119,7 +136,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § XVII",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/swine-snouts.m4a"
   },
   {
     "id": "counsellor-mule",
@@ -128,7 +146,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § CXLIII",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/counsellor-mule.m4a"
   },
   {
     "id": "confounded-lice",
@@ -137,7 +156,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § CCCCLXXXI",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/confounded-lice.m4a"
   },
   {
     "id": "proud-buzzards",
@@ -146,7 +166,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § CCCCLXXXVI",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/proud-buzzards.m4a"
   },
   {
     "id": "half-learned",
@@ -155,7 +176,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § DCLXII",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/half-learned.m4a"
   },
   {
     "id": "vilest-miscreant",
@@ -164,7 +186,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § DCLXVII",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/vilest-miscreant.m4a"
   },
   {
     "id": "mere-momus",
@@ -173,7 +196,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § DCLXVIII",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/mere-momus.m4a"
   },
   {
     "id": "curse-erasmus",
@@ -182,7 +206,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § DCLXVIII",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/curse-erasmus.m4a"
   },
   {
     "id": "epicurus-lucian",
@@ -191,7 +216,8 @@
     "year": "1531–1546",
     "translation": "William Hazlitt (1857)",
     "reference": "Table Talk, § DCLXXVI",
-    "link": "https://ccel.org/ccel/luther/tabletalk"
+    "link": "https://ccel.org/ccel/luther/tabletalk",
+    "audio": "/audio/epicurus-lucian.m4a"
   },
   {
     "id": "too-human",
@@ -200,7 +226,8 @@
     "year": "1525",
     "translation": "Henry Cole (1823)",
     "reference": "Introduction, Sect. XVI",
-    "link": "https://archive.org/details/bub_gb_4CkBAAAAQAAJ"
+    "link": "https://archive.org/details/bub_gb_4CkBAAAAQAAJ",
+    "audio": "/audio/too-human.m4a"
   },
   {
     "id": "dung-in-gold",
@@ -209,7 +236,8 @@
     "year": "1525",
     "translation": "Henry Cole (1823)",
     "reference": "Introduction",
-    "link": "https://archive.org/details/bub_gb_4CkBAAAAQAAJ"
+    "link": "https://archive.org/details/bub_gb_4CkBAAAAQAAJ",
+    "audio": "/audio/dung-in-gold.m4a"
   },
   {
     "id": "swinish-tribe",
@@ -218,7 +246,8 @@
     "year": "1525",
     "translation": "Henry Cole (1823)",
     "reference": "Introduction, Sect. II",
-    "link": "https://archive.org/details/bub_gb_4CkBAAAAQAAJ"
+    "link": "https://archive.org/details/bub_gb_4CkBAAAAQAAJ",
+    "audio": "/audio/swinish-tribe.m4a"
   },
   {
     "id": "sleepily",
@@ -227,7 +256,8 @@
     "year": "1525",
     "translation": "Henry Cole (1823)",
     "reference": "Introduction, Sect. IV",
-    "link": "https://archive.org/details/bub_gb_4CkBAAAAQAAJ"
+    "link": "https://archive.org/details/bub_gb_4CkBAAAAQAAJ",
+    "audio": "/audio/sleepily.m4a"
   },
   {
     "id": "asses-and-knaves",
@@ -236,7 +266,8 @@
     "year": "1520",
     "translation": "Wace & Buchheim, First Principles of the Reformation (1883)",
     "reference": "Part II",
-    "link": "https://ccel.org/ccel/luther/first_prin"
+    "link": "https://ccel.org/ccel/luther/first_prin",
+    "audio": "/audio/asses-and-knaves.m4a"
   },
   {
     "id": "drunken-fools",
@@ -245,7 +276,8 @@
     "year": "1520",
     "translation": "Wace & Buchheim, First Principles of the Reformation (1883)",
     "reference": "Part II",
-    "link": "https://ccel.org/ccel/luther/first_prin"
+    "link": "https://ccel.org/ccel/luther/first_prin",
+    "audio": "/audio/drunken-fools.m4a"
   },
   {
     "id": "den-of-thieves",
@@ -254,6 +286,7 @@
     "year": "1520",
     "translation": "Wace & Buchheim, First Principles of the Reformation (1883)",
     "reference": "Letter to Leo X",
-    "link": "https://ccel.org/ccel/luther/first_prin"
+    "link": "https://ccel.org/ccel/luther/first_prin",
+    "audio": "/audio/den-of-thieves.m4a"
   }
 ]

@@ -111,7 +111,9 @@ let lastVoice = "";
 
 function updateNote(germanVoiceFound = true, voice = lastVoice) {
   lastVoice = voice;
-  if (!speechSupported()) {
+  if (voice === "recording") {
+    els.note.textContent = "";
+  } else if (!speechSupported()) {
     els.note.textContent = "This browser can't read aloud, but the insults still sting.";
   } else if (!germanVoiceFound || noGermanVoice()) {
     els.note.textContent = `No German voice was found, so the default voice is reading (${voice}).`;
