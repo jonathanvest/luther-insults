@@ -126,5 +126,8 @@ export function speak(item: Speakable, mode: Mode = "english", onEnd?: () => voi
   utterance.onerror = () => onEnd?.();
 
   synth.speak(utterance);
-  return { voice: voice?.name ?? "default", germanVoiceFound: voice !== null };
+  return {
+    voice: voice ? `${voice.name} (${voice.lang})` : `default voice, ${voices.length} voices on device`,
+    germanVoiceFound: voice !== null,
+  };
 }

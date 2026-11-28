@@ -104,16 +104,19 @@ function say() {
   if (!current) return;
   document.body.classList.add("speaking");
   const result = speak(current, mode(), () => document.body.classList.remove("speaking"));
-  updateNote(result.germanVoiceFound);
+  updateNote(result.germanVoiceFound, result.voice);
 }
 
-function updateNote(germanVoiceFound = true) {
+let lastVoice = "";
+
+function updateNote(germanVoiceFound = true, voice = lastVoice) {
+  lastVoice = voice;
   if (!speechSupported()) {
     els.note.textContent = "This browser can't read aloud, but the insults still sting.";
   } else if (!germanVoiceFound || noGermanVoice()) {
-    els.note.textContent = "No German voice was found on this device, so the default voice is reading.";
+    els.note.textContent = `No German voice was found, so the default voice is reading (${voice}).`;
   } else {
-    els.note.textContent = "";
+    els.note.textContent = voice ? `Read by ${voice}` : "";
   }
 }
 
