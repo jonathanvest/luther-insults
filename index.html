@@ -2,12 +2,65 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#efe4cc" />
+    <meta name="description" content="Genuine insults from Martin Luther, read aloud in a German accent. Every quote checked against public-domain sources." />
+    <meta property="og:title" content="Luther Insults" />
+    <meta property="og:description" content="Genuine insults from Martin Luther, read aloud in a German accent." />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>luther-insults</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=UnifrakturMaguntia&display=swap"
+      rel="stylesheet"
+    />
+    <title>Luther Insults</title>
   </head>
   <body>
-    <div id="app"></div>
+    <main class="sheet">
+      <header class="masthead">
+        <p class="kicker">Anno Domini MDXX – MDXLVI</p>
+        <h1>Luther Insults</h1>
+        <p class="tagline">Genuine invective from Dr. Martin Luther, read aloud</p>
+        <div class="rule" aria-hidden="true"><span>❧</span></div>
+      </header>
+
+      <section class="stage" aria-live="polite">
+        <p class="placeholder" id="placeholder">Press the button and receive a scolding from the Reformer himself.</p>
+        <blockquote id="quote" hidden>
+          <p id="quote-text"></p>
+          <footer>
+            <cite id="cite"><span id="source"></span>, <span id="year"></span></cite>
+            <p id="translation" class="translation"></p>
+          </footer>
+        </blockquote>
+      </section>
+
+      <button id="insult-btn" class="insult-btn" type="button">Insult me</button>
+
+      <div class="controls">
+        <button id="replay-btn" type="button" disabled><span aria-hidden="true">↻</span> Replay</button>
+        <label id="german-label" class="toggle disabled">
+          <input id="german-toggle" type="checkbox" role="switch" disabled />
+          <span class="track" aria-hidden="true"></span>
+          <span>German original</span>
+        </label>
+        <button id="copy-btn" type="button" disabled>Copy</button>
+        <button id="share-btn" type="button" disabled>Share</button>
+      </div>
+
+      <p id="status" class="status" role="status"></p>
+      <p id="voice-note" class="voice-note"></p>
+
+      <footer class="colophon">
+        <div class="rule" aria-hidden="true"><span>✠</span></div>
+        <p>
+          Every quotation is copied word for word from a public-domain text: older English translations
+          (Cole 1823, Hazlitt 1857, Wace &amp; Buchheim 1883) or the original German of the Weimar edition,
+          translated literally where no old translation exists. Each one links to its source.
+        </p>
+      </footer>
+    </main>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
